@@ -1,6 +1,6 @@
 module app
 
-go 1.26.11
+go 1.27.4
 
 require (
 	github.com/go-resty/resty/v2 v2.17.2
